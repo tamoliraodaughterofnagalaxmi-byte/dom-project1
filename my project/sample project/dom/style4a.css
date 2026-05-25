@@ -1,0 +1,116 @@
+ *{
+    background-color: rgb(218, 212, 206);
+ }
+ .box{
+    height:600px;
+    width:600px;
+    background-color: white;
+    align-items: center;
+    margin-left: 200px;
+    margin-top:50px;
+    border:0cap
+ }
+.heading{
+    align-items: center;
+    background-color:white; 
+    align-items: center;
+    margin-left: 180px;
+
+}
+.subheading{
+    align-items: center;
+    background-color:white; 
+     margin-left: 18px;
+}
+.mini1,.mini2,.mini3{
+     background-color:white; 
+      margin-left: 18px;
+}
+.title,.url,.select{
+     background-color:white; 
+      margin-left: 18px;
+      width:500px;
+      height:30px;
+      border-width: 1px;
+}
+.addbookmark{
+    margin-top: 15px;
+    margin-left:18px;
+    height:28px;
+    background-color: rgb(70, 172, 70);
+    color:white;
+    border-width: 0cap;
+    font-weight: 5px;
+    padding: 5px 5px ;
+}
+.all{
+    margin-left: 20px;
+    height:27px;
+    width:35px;
+      background-color: rgb(70, 172, 70);
+    color:white;
+    margin-right:20px;
+    border-width: 0cap;
+}
+
+.work{
+    margin-left: 10px;
+    height:27px;
+    width:45px;
+      background-color:white;
+   border:2px;
+   color:grey;
+    margin-right:20px;
+    border-width: 0cap;
+}
+.study{
+    margin-left: 10px;
+    height:27px;
+    width:45px;
+      background-color:white;
+   border:2px;
+   color:grey;
+    margin-right:20px;
+    border-width: 0cap;
+}
+.entertainment{
+    margin-left: 10px;
+    height:27px;
+    width:45px;
+      background-color:white;
+   border:2px;
+   color:grey;
+    margin-right:20px;
+    border-width: 0cap;
+}
+.data{
+   background-color:white; 
+      margin-left: 18px; 
+}
+.delete{
+    background-color: red;
+    color: white;
+    padding:5px 10px;
+    border-width: 0cap;
+    margin-right: 5px;
+}
+.bookmark-item{
+    background-color: white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    
+}
+.task-row{
+    background-color: white;
+}
+.bookmark-content{
+    display:flex;
+    gap:15px;
+     background-color: white;
+}
+
+   
+
+

@@ -1,0 +1,100 @@
+.box{
+    width: 500px;;
+    border:2px  black;
+    margin:100px 200px 20px 200px;
+    background-color: white;
+    padding:50px;
+    height:600px
+    
+}
+ *{
+    background-color: rgb(194, 191, 188);
+ }  
+
+
+.heading{
+    text-align: center;
+    background-color: white;
+}
+.para{
+    line-height: 30px;
+    color: #726d6d;
+    font-size: larger;
+    background-color: white;
+    
+
+    
+}
+
+.text{
+    background-color: white;
+    width:400px;
+    height:45px;
+    padding-left: 5px;
+ 
+
+}
+
+.check{
+    display:inline-block;
+    background-color: aqua;
+    height:45px;
+
+    
+    
+}
+.box2{
+   border:2px white;
+   padding:15px;
+   margin-top: 20px;
+   
+}
+.heading2{
+    
+    color:rgb(195, 0, 255);
+    font-weight: bold;
+    margin-bottom:10px;
+}
+.list{
+    list-style-type: circle;
+}
+
+    
+.box2,.heading2,.list,.lista,.listb,.listc{
+background-color: rgb(166, 184, 204);
+ }
+    
+.palindrome{
+    background-color:green;
+    height:60px;
+    width:250px;
+    text-align: center;
+    margin-top: 20px;
+    padding-top:30px;
+    color:white;
+    font-weight: bold;
+    font-size:larger;
+    margin-left:60px;
+}
+.not_palindrome{
+    background-color: rgb(223, 194, 199);
+     height:60px;
+    width:250px;
+     text-align: center;
+    margin-top: 20px;
+    padding-top:30px;
+    color:purple;
+    font-weight: bold;
+    margin-left: 30px;
+    
+}
+.hidden{
+    display:none;
+    }
+.emoji{
+    font-size: large;
+}
+.emoji1{
+    font-size: large;
+}
+
